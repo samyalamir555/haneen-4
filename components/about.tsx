@@ -53,12 +53,13 @@ export function About() {
           <Reveal delay={100}>
             <div className="max-w-2xl space-y-4 text-sm font-medium leading-relaxed text-foreground/85 md:text-[15px]">
               <p>
-                I&apos;m a Graphic Designer creating visual experiences that communicate clearly,
-                tell stories, and leave a lasting impression.
+                I&apos;m a Graphic Designer passionate about creating impactful visual experiences.
+                I specialize in social media design, advertising, branding, and visual identities,
+                combining creativity and storytelling to bring ideas to life.
               </p>
               <p>
-                From social media and campaigns to branding and visual identities, I bring ideas to
-                life through thoughtful design and fresh perspectives.
+                I&apos;m always eager to learn, explore new styles, and create meaningful designs
+                that make a lasting impression.
               </p>
             </div>
           </Reveal>
