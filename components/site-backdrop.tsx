@@ -1,45 +1,18 @@
 const shapes = [
   {
     src: '/images/shapes/torus.png',
-    position: 'left-[-3%] top-[9%] w-[clamp(92px,9.5vw,158px)]',
-    rotate: '-14deg',
-    duration: '12s',
-    delay: '0s',
-  },
-  {
-    src: '/images/shapes/sparkle.png',
-    position: 'left-[1.5%] top-[44%] w-[clamp(68px,7vw,118px)]',
-    rotate: '10deg',
-    duration: '9s',
-    delay: '1.4s',
-  },
-  {
-    src: '/images/shapes/cube.png',
-    position: 'left-[-1.5%] top-[73%] w-[clamp(82px,8.5vw,140px)]',
-    rotate: '-8deg',
-    duration: '11s',
-    delay: '0.6s',
-  },
-  {
-    src: '/images/shapes/ribbon.png',
-    position: 'right-[-3%] top-[11%] w-[clamp(86px,8.5vw,146px)]',
-    rotate: '12deg',
-    duration: '13s',
-    delay: '0.8s',
-  },
-  {
-    src: '/images/shapes/orb.png',
-    position: 'right-[1.5%] top-[43%] w-[clamp(70px,7.5vw,126px)]',
-    rotate: '-6deg',
-    duration: '10s',
-    delay: '2s',
+    position: 'right-[2%] top-[14%] w-[clamp(96px,10vw,168px)]',
+    rotate: '-12deg',
   },
   {
     src: '/images/shapes/pyramid.png',
-    position: 'right-[-1.5%] top-[72%] w-[clamp(82px,8.5vw,140px)]',
-    rotate: '9deg',
-    duration: '12.5s',
-    delay: '0.3s',
+    position: 'right-[1.5%] bottom-[12%] w-[clamp(84px,9vw,148px)]',
+    rotate: '10deg',
+  },
+  {
+    src: '/images/shapes/sparkle.png',
+    position: 'left-[1.5%] top-[22%] w-[clamp(80px,9vw,148px)]',
+    rotate: '8deg',
   },
 ]
 
@@ -62,14 +35,8 @@ export function SiteBackdrop() {
           alt=""
           loading="lazy"
           decoding="async"
-          className={`bg-shape absolute hidden h-auto select-none opacity-85 mix-blend-screen md:block ${shape.position}`}
-          style={
-            {
-              '--shape-rotate': shape.rotate,
-              '--shape-duration': shape.duration,
-              '--shape-delay': shape.delay,
-            } as React.CSSProperties
-          }
+          className={`absolute hidden h-auto select-none opacity-85 mix-blend-screen md:block ${shape.position}`}
+          style={{ transform: `rotate(${shape.rotate})` }}
         />
       ))}
 

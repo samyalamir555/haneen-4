@@ -224,11 +224,6 @@
     animation: chip-in 0.65s cubic-bezier(0.34, 1.56, 0.64, 1) var(--chip-delay, 0ms) both;
   }
 
-  .bg-shape {
-    transform: rotate(var(--shape-rotate, 0deg));
-    animation: shape-float var(--shape-duration, 11s) ease-in-out var(--shape-delay, 0ms) infinite;
-    will-change: transform;
-  }
 }
 
 @keyframes marquee {
@@ -353,15 +348,6 @@
   }
 }
 
-@keyframes shape-float {
-  0%,
-  100% {
-    transform: translate3d(0, 0, 0) rotate(var(--shape-rotate, 0deg));
-  }
-  50% {
-    transform: translate3d(0, -24px, 0) rotate(calc(var(--shape-rotate, 0deg) + 12deg));
-  }
-}
 
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -378,8 +364,7 @@
   .dialog-media,
   .dialog-rise,
   .dialog-word,
-  .dialog-chip,
-  .bg-shape {
+  .dialog-chip {
     animation: none !important;
     opacity: 1 !important;
     filter: none !important;
