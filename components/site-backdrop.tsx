@@ -1,3 +1,7 @@
+'use client'
+
+import { useEffect, useState } from 'react'
+
 const shapes = [
   {
     src: '/images/shapes/torus.png',
@@ -11,21 +15,34 @@ const shapes = [
   },
   {
     src: '/images/shapes/sparkle.png',
-    position: 'left-[1.5%] top-[22%] w-[clamp(80px,9vw,148px)]',
+    position: 'left-[6%] top-[36%] w-[clamp(76px,8.5vw,140px)]',
     rotate: '8deg',
   },
 ]
 
 export function SiteBackdrop() {
+  const [heroPassed, setHeroPassed] = useState(false)
+
+  useEffect(() => {
+    const hero = document.getElementById('top')
+    if (!hero) return
+    const observer = new IntersectionObserver(
+      ([entry]) => setHeroPassed(!entry.isIntersecting),
+      { threshold: 0.35 },
+    )
+    observer.observe(hero)
+    return () => observer.disconnect()
+  }, [])
+
   return (
     <div
       aria-hidden="true"
       className="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
     >
       <div className="absolute inset-0 bg-[radial-gradient(125%_90%_at_50%_-12%,#2b156b_0%,#0e0724_44%,#05030c_80%)]" />
-      <div className="backdrop-drift-a absolute -bottom-48 -left-40 size-[46rem] rounded-full bg-[radial-gradient(circle,rgba(130,83,255,0.34),transparent_65%)] blur-2xl" />
-      <div className="backdrop-drift-b absolute -right-44 top-1/4 size-[40rem] rounded-full bg-[radial-gradient(circle,rgba(99,228,255,0.16),transparent_65%)] blur-2xl" />
-      <div className="backdrop-drift-b absolute -top-32 left-1/3 size-[34rem] rounded-full bg-[radial-gradient(circle,rgba(99,228,255,0.10),transparent_65%)] blur-2xl" />
+      <div className="absolute -bottom-48 -left-40 size-[46rem] rounded-full bg-[radial-gradient(circle,rgba(130,83,255,0.34),transparent_65%)] blur-2xl" />
+      <div className="absolute -right-44 top-1/4 size-[40rem] rounded-full bg-[radial-gradient(circle,rgba(99,228,255,0.16),transparent_65%)] blur-2xl" />
+      <div className="absolute -top-32 left-1/3 size-[34rem] rounded-full bg-[radial-gradient(circle,rgba(99,228,255,0.10),transparent_65%)] blur-2xl" />
       <div className="grid-fade absolute inset-0" />
 
       {shapes.map((shape) => (
@@ -35,7 +52,9 @@ export function SiteBackdrop() {
           alt=""
           loading="lazy"
           decoding="async"
-          className={`absolute hidden h-auto select-none opacity-85 mix-blend-screen md:block ${shape.position}`}
+          className={`absolute hidden h-auto select-none mix-blend-screen transition-opacity duration-700 md:block ${
+            heroPassed ? 'opacity-85' : 'opacity-0'
+          } ${shape.position}`}
           style={{ transform: `rotate(${shape.rotate})` }}
         />
       ))}

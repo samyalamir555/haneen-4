@@ -185,14 +185,6 @@
     animation: float 8s ease-in-out infinite;
   }
 
-  .backdrop-drift-a {
-    animation: backdrop-drift-a 26s ease-in-out infinite;
-  }
-
-  .backdrop-drift-b {
-    animation: backdrop-drift-b 32s ease-in-out infinite;
-  }
-
   .dialog-overlay {
     animation: overlay-in 0.5s ease-out both;
   }
@@ -253,26 +245,6 @@
   }
   50% {
     transform: translateY(-14px) rotate(-3deg);
-  }
-}
-
-@keyframes backdrop-drift-a {
-  0%,
-  100% {
-    transform: translate3d(0, 0, 0) scale(1);
-  }
-  50% {
-    transform: translate3d(90px, -70px, 0) scale(1.14);
-  }
-}
-
-@keyframes backdrop-drift-b {
-  0%,
-  100% {
-    transform: translate3d(0, 0, 0) scale(1);
-  }
-  50% {
-    transform: translate3d(-80px, 60px, 0) scale(1.1);
   }
 }
 
@@ -357,8 +329,6 @@
   .marquee,
   .float-slow,
   .hero-rise,
-  .backdrop-drift-a,
-  .backdrop-drift-b,
   .dialog-overlay,
   .dialog-panel,
   .dialog-media,
