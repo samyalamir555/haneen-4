@@ -2,6 +2,7 @@ import { Download, Mail } from 'lucide-react'
 import { ExtrudeText } from '@/components/extrude-text'
 import { WhatsAppIcon } from '@/components/icons/whatsapp'
 import { Reveal } from '@/components/reveal'
+import { SectionShapes } from '@/components/section-shapes'
 
 const CV_PATH = '/haneen-el-sherbiny-cv.pdf'
 // Placeholder inbox — swap in Haneen's real email before publishing.
@@ -16,6 +17,18 @@ const footerLinks = [
 export function Contact() {
   return (
     <section id="contact" className="relative scroll-mt-24 overflow-hidden">
+      <SectionShapes
+        shapes={[
+          { name: 'torus', className: 'left-[4%] top-[18%] w-[clamp(86px,8.5vw,148px)]', rotate: -10, duration: 11 },
+          {
+            name: 'sparkle',
+            className: 'right-[4%] top-[10%] w-[clamp(64px,6.5vw,112px)]',
+            rotate: 10,
+            duration: 9,
+            delay: 500,
+          },
+        ]}
+      />
       <div className="mx-auto flex max-w-7xl flex-col items-center px-5 pb-20 pt-24 text-center md:px-8 md:pb-24 md:pt-32">
         <Reveal>
           <p className="eyebrow">04 — Let’s work together</p>

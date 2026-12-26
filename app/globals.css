@@ -185,6 +185,10 @@
     animation: float 8s ease-in-out infinite;
   }
 
+  .shape-float {
+    animation: shape-float var(--shape-duration, 10s) ease-in-out var(--shape-delay, 0ms) infinite;
+  }
+
   .dialog-overlay {
     animation: overlay-in 0.5s ease-out both;
   }
@@ -224,6 +228,16 @@
   }
   to {
     transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes shape-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(var(--shape-rotate, 0deg));
+  }
+  50% {
+    transform: translate3d(0, -14px, 0) rotate(calc(var(--shape-rotate, 0deg) + 6deg));
   }
 }
 
@@ -343,6 +357,11 @@
 
   .float-slow {
     transform: rotate(-8deg);
+  }
+
+  .shape-float {
+    animation: none !important;
+    transform: rotate(var(--shape-rotate, 0deg));
   }
 
   .reveal {

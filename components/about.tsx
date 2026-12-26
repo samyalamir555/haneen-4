@@ -1,10 +1,23 @@
 import { ArrowUpRight } from 'lucide-react'
 import { ExtrudeText } from '@/components/extrude-text'
 import { Reveal } from '@/components/reveal'
+import { SectionShapes } from '@/components/section-shapes'
 
 export function About() {
   return (
     <section id="about" className="relative scroll-mt-24 overflow-hidden py-24 md:py-32">
+      <SectionShapes
+        shapes={[
+          { name: 'torus', className: 'right-[2%] top-[9%] w-[clamp(88px,8.5vw,150px)]', rotate: -10, duration: 11 },
+          {
+            name: 'sparkle',
+            className: 'right-[1.5%] top-[54%] w-[clamp(60px,6vw,104px)]',
+            rotate: 10,
+            duration: 9,
+            delay: 500,
+          },
+        ]}
+      />
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -left-52 top-1/4 -z-10 size-[38rem] rounded-full bg-[radial-gradient(circle,rgba(130,83,255,0.22),transparent_65%)] blur-2xl"
