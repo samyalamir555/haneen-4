@@ -44,7 +44,7 @@ export function Toolkit() {
   return (
     <section
       id="toolkit"
-      className="relative scroll-mt-24 overflow-hidden border-t border-border/60 bg-surface/40 py-24 md:py-32"
+      className="relative scroll-mt-24 overflow-hidden bg-surface/25 py-24 md:py-32"
     >
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="flex flex-col items-center gap-5 text-center">

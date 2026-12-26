@@ -1,9 +1,11 @@
-import { Download } from 'lucide-react'
+import { Download, Mail } from 'lucide-react'
 import { ExtrudeText } from '@/components/extrude-text'
 import { WhatsAppIcon } from '@/components/icons/whatsapp'
 import { Reveal } from '@/components/reveal'
 
 const CV_PATH = '/haneen-el-sherbiny-cv.pdf'
+// Placeholder inbox — swap in Haneen's real email before publishing.
+const CONTACT_EMAIL = 'your-email@example.com'
 
 const footerLinks = [
   { href: '#about', label: 'About' },
@@ -13,12 +15,7 @@ const footerLinks = [
 
 export function Contact() {
   return (
-    <section id="contact" className="relative scroll-mt-24 overflow-hidden border-t border-border/60">
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute inset-0 bg-[radial-gradient(110%_90%_at_50%_115%,#2a1468_0%,#0c0622_46%,#05030c_82%)]" />
-        <div className="grain absolute inset-0" />
-      </div>
-
+    <section id="contact" className="relative scroll-mt-24 overflow-hidden">
       <div className="mx-auto flex max-w-7xl flex-col items-center px-5 pb-20 pt-24 text-center md:px-8 md:pb-24 md:pt-32">
         <Reveal>
           <p className="eyebrow">04 — Let’s work together</p>
@@ -51,6 +48,13 @@ export function Contact() {
               <span>Download my CV</span>
             </a>
             <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-border px-8 py-4 text-xs font-extrabold uppercase tracking-[0.24em] text-foreground transition-colors hover:border-aqua hover:text-aqua sm:w-auto"
+            >
+              <Mail className="size-4" aria-hidden="true" />
+              <span>My Email</span>
+            </a>
+            <a
               href="https://wa.me/201099504763"
               target="_blank"
               rel="noopener noreferrer"
@@ -63,7 +67,7 @@ export function Contact() {
         </Reveal>
       </div>
 
-      <footer className="border-t border-border/60">
+      <footer>
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-5 py-6 text-[10px] font-bold uppercase tracking-[0.24em] text-muted-foreground sm:flex-row md:px-8">
           <div className="flex flex-col items-center gap-3 sm:flex-row sm:gap-4">
             <p className="flex items-center gap-2">
