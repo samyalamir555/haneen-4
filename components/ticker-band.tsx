@@ -11,7 +11,7 @@ const items = [
 
 export function TickerBand() {
   return (
-    <div className="relative border-y border-border/60 bg-surface/50 py-5">
+    <div className="relative py-5">
       <Marquee duration={40}>
         {items.map((item) => (
           <span

@@ -1,4 +1,5 @@
 import { Reveal } from '@/components/reveal'
+import { SectionShapes } from '@/components/section-shapes'
 
 type AppIcon = {
   name: string
@@ -44,8 +45,20 @@ export function Toolkit() {
   return (
     <section
       id="toolkit"
-      className="relative scroll-mt-24 overflow-hidden border-t border-border/60 bg-surface/40 py-24 md:py-32"
+      className="relative scroll-mt-24 overflow-hidden py-24 md:py-32"
     >
+      <SectionShapes
+        shapes={[
+          {
+            name: 'cube',
+            className: 'left-[3%] top-[11%] w-[clamp(74px,7.5vw,130px)]',
+            rotate: 12,
+            duration: 11,
+            delay: 300,
+          },
+          { name: 'pyramid', className: 'right-[3%] top-[8%] w-[clamp(74px,7.5vw,128px)]', rotate: 10, duration: 9 },
+        ]}
+      />
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="flex flex-col items-center gap-5 text-center">
           <Reveal className="flex flex-col items-center gap-5">

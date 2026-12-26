@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { ArrowUpRight, Download, Menu, X } from 'lucide-react'
+import { ArrowUpRight, Menu, X } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 const navLinks = [
@@ -138,18 +138,6 @@ export function SiteHeader() {
 
           <div className="flex items-center gap-2">
             <a
-              href="/haneen-el-sherbiny-cv.pdf"
-              download
-              className={cn(
-                pillBase,
-                pillTone,
-                'hidden h-12 items-center gap-2 px-4 text-[11px] font-extrabold uppercase tracking-[0.18em] text-foreground hover:border-aqua/50 hover:text-aqua md:inline-flex',
-              )}
-            >
-              <Download className="size-3.5" aria-hidden="true" />
-              CV
-            </a>
-            <a
               href="#contact"
               onClick={() => setMenuOpen(false)}
               className="hidden h-12 items-center rounded-full bg-aqua px-5 text-[11px] font-extrabold uppercase tracking-[0.18em] text-background shadow-[0_0_30px_-8px_rgba(99,228,255,0.9)] transition-colors hover:bg-foreground md:inline-flex"
@@ -212,16 +200,7 @@ export function SiteHeader() {
                     </li>
                   ))}
                 </ul>
-                <div className="mt-2 flex gap-2 border-t border-border pt-2.5">
-                  <a
-                    href="/haneen-el-sherbiny-cv.pdf"
-                    download
-                    onClick={() => setMenuOpen(false)}
-                    className="inline-flex h-11 flex-1 items-center justify-center gap-2 rounded-full border border-border px-3 text-[10px] font-extrabold uppercase tracking-[0.12em] text-foreground transition-colors hover:border-aqua hover:text-aqua"
-                  >
-                    <Download className="size-3.5" aria-hidden="true" />
-                    Download CV
-                  </a>
+                <div className="mt-2 flex border-t border-border pt-2.5">
                   <a
                     href="#contact"
                     onClick={() => setMenuOpen(false)}

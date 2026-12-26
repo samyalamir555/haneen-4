@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { ExtrudeText } from '@/components/extrude-text'
 import { ProjectDialog } from '@/components/project-dialog'
 import { Reveal } from '@/components/reveal'
+import { SectionShapes } from '@/components/section-shapes'
 import { WorkCard } from '@/components/work-card'
 import { projects } from '@/lib/projects'
 
@@ -11,11 +12,20 @@ export function Work() {
   const [selected, setSelected] = useState<number | null>(null)
 
   return (
-    <section id="work" className="relative scroll-mt-24 overflow-hidden border-t border-border/60 py-24 md:py-32">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[34rem] bg-[radial-gradient(60%_70%_at_50%_0%,rgba(130,83,255,0.24),transparent_70%)]"
+    <section id="work" className="relative scroll-mt-24 overflow-hidden py-24 md:py-32">
+      <SectionShapes
+        shapes={[
+          { name: 'ribbon', className: 'left-[2%] top-[10%] w-[clamp(76px,7.5vw,132px)]', rotate: -14, duration: 12 },
+          {
+            name: 'orb',
+            className: 'right-[2%] top-[7%] w-[clamp(82px,8vw,142px)]',
+            rotate: 0,
+            duration: 10,
+            delay: 400,
+          },
+        ]}
       />
+
 
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <Reveal className="flex flex-col items-center gap-5 text-center">
