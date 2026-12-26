@@ -72,7 +72,9 @@ export function Contact() {
           <div className="flex flex-col items-center gap-3 sm:flex-row sm:gap-4">
             <p className="flex items-center gap-2">
               <span>© 2026</span>
-              <span className="text-[14px] normal-case tracking-normal">سامي الأمير الشربيني</span>
+              <span dir="rtl" lang="ar" className="text-[15px] font-extrabold normal-case tracking-normal">
+                سامي الأمير الشربيني
+              </span>
             </p>
             <a
               href="https://wa.me/201068154059"
