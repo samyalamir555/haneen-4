@@ -6,6 +6,7 @@
   --font-display: var(--font-anton), var(--font-cairo), sans-serif;
 
   --color-background: var(--background);
+  --color-footer: var(--footer);
   --color-foreground: var(--foreground);
   --color-surface: var(--surface);
   --color-surface-2: var(--surface-2);
@@ -40,6 +41,7 @@
 :root {
   color-scheme: dark;
   --background: #05030c;
+  --footer: #000000;
   --foreground: #f1ecff;
   --surface: #0d0720;
   --surface-2: #150d2e;

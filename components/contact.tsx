@@ -80,7 +80,7 @@ export function Contact() {
         </Reveal>
       </div>
 
-      <footer>
+      <footer className="bg-footer">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-5 py-6 text-[10px] font-bold uppercase tracking-[0.24em] text-muted-foreground sm:flex-row md:px-8">
           <div className="flex flex-col items-center gap-3 sm:flex-row sm:gap-4">
             <p className="flex items-center gap-2">
